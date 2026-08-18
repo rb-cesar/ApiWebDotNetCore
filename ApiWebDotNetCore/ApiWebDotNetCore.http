@@ -1,0 +1,6 @@
+@ApiWebDotNetCore_HostAddress = http://localhost:5129
+
+GET {{ApiWebDotNetCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
